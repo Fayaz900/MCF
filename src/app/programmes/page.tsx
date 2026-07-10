@@ -2,7 +2,15 @@ import Image from "next/image";
 import { EventCard } from "@/components/EventCard";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
-import { events, programmes, site, umrahGallery } from "@/data/content";
+import {
+  azadCommemoration,
+  events,
+  ladiesHostelGallery,
+  mediationGallery,
+  programmes,
+  site,
+  umrahGallery,
+} from "@/data/content";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -58,6 +66,42 @@ export default function ProgrammesPage() {
                     {programme.cta}
                   </p>
                 )}
+                {programme.id === "ladies-hostel" && (
+                  <div className="mt-5 grid grid-cols-2 gap-3">
+                    {ladiesHostelGallery.map((img) => (
+                      <div
+                        key={img.src}
+                        className="group/thumb relative aspect-[4/3] overflow-hidden rounded-xl border border-mcf-navy/8 shadow-sm"
+                      >
+                        <Image
+                          src={img.src}
+                          alt={img.alt}
+                          fill
+                          className="object-cover transition-transform duration-500 group-hover/thumb:scale-110"
+                          sizes="(max-width: 640px) 45vw, 240px"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {programme.id === "mediation" && (
+                  <div className="mt-5 grid grid-cols-2 gap-3">
+                    {mediationGallery.map((img) => (
+                      <div
+                        key={img.src}
+                        className="group/thumb relative aspect-[4/3] overflow-hidden rounded-xl border border-mcf-navy/8 shadow-sm"
+                      >
+                        <Image
+                          src={img.src}
+                          alt={img.alt}
+                          fill
+                          className="object-cover transition-transform duration-500 group-hover/thumb:scale-110"
+                          sizes="(max-width: 640px) 45vw, 240px"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                )}
                 {programme.id === "umrah" && (
                   <div className="mt-5 grid grid-cols-3 gap-3">
                     {umrahGallery.map((img) => (
@@ -79,6 +123,36 @@ export default function ProgrammesPage() {
               </Reveal>
             </article>
           ))}
+        </div>
+
+        <div className="mt-24">
+          <Reveal>
+            <SectionHeading
+              eyebrow="Cultural Programme"
+              title={azadCommemoration.title}
+              description={azadCommemoration.description}
+            />
+          </Reveal>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {azadCommemoration.gallery.map((item, index) => (
+              <Reveal key={item.src} delay={index * 80}>
+                <figure className="group overflow-hidden rounded-2xl border border-mcf-navy/8 bg-white shadow-sm">
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    <Image
+                      src={item.src}
+                      alt={item.alt}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    />
+                  </div>
+                  <figcaption className="px-4 py-3 text-sm leading-relaxed text-foreground/75">
+                    {item.caption}
+                  </figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </div>
         </div>
 
         <div className="mt-24">

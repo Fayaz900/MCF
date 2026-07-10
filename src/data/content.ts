@@ -148,7 +148,7 @@ export const programmes = [
     description:
       "The MCF Ernakulam has initiated a new hostel dedicated to the safety and well-being of women. This facility, located in Thevara within the city limits, aims to provide convenient accommodation for students and working women.",
     details:
-      "Inaugurated by Hibi Eedan, MP. MCF has announced plans to expand its services across Kerala, reflecting its commitment to support women throughout the state.",
+      "Inaugurated by Mayor Sri. M. Anil Kumar. Sri. T.J. Vinod MLA delivered the felicitation address. MCF has announced plans to expand its services across Kerala, reflecting its commitment to support women throughout the state.",
     image: "/images/brochure/page-06.png",
     accent: "green" as const,
   },
@@ -157,9 +157,9 @@ export const programmes = [
     title: "Mediation & Arbitration Cell",
     subtitle: "Cost-effective dispute resolution",
     description:
-      "The Act aims to promote and facilitate mediation, placing a special emphasis on institutional mediation. It offers a framework for cost-effective and timely dispute resolution through both online and community mediation.",
+      "The Act aims to promote and facilitate mediation, placing a special emphasis on institutional mediation. It offers a framework for cost-effective and timely dispute resolution through both online and community mediation. Additionally, the Act includes provisions for the enforcement of mediated settlement agreements and the establishment of the Mediation Council of India.",
     details:
-      "Inaugurated by Hon'ble Justice C.K. Abdul Raheem. Adv. A. Assim Hussain made the keynote address. Iqbal Valiyaveettil — Chairman MCF presided over the function.",
+      "The function was inaugurated by Hon'ble Justice C.K. Abdul Raheem. Adv. A. Assim Hussain made the keynote address. Iqbal Valiyaveettil — Chairman MCF presided over the function.",
     image: "/images/brochure/page-07.png",
     accent: "navy" as const,
   },
@@ -173,6 +173,28 @@ export const programmes = [
       "Umrah service programme conducted by MCF in incorporation with Alfalah Group, inaugurated by Hibi Eden MP. Sri. T.J. Vinod MLA made the keynote address. Iqbal Valiyaveettil — Chairman MCF — presided over the meeting, and Adv. T.P.M Ibrahim Khan and Sri. Sahil — Chairman Alfalah Group — participated at the function.",
     image: "/images/brochure/page-05.png",
     accent: "green" as const,
+  },
+];
+
+export const ladiesHostelGallery = [
+  {
+    src: "/images/ladies-hostel/hostel-inauguration.png",
+    alt: "MCF Ladies Hostel inaugurated by Mayor Sri. M. Anil Kumar",
+  },
+  {
+    src: "/images/ladies-hostel/hostel-felicitation.png",
+    alt: "Felicitation address by Sri. T.J. Vinod MLA at the hostel inauguration",
+  },
+];
+
+export const mediationGallery = [
+  {
+    src: "/images/mediation-arbitration/mediation-keynote.png",
+    alt: "Keynote address at the Mediation & Arbitration Cell inauguration",
+  },
+  {
+    src: "/images/mediation-arbitration/mediation-inauguration.png",
+    alt: "Hon'ble Justice C.K. Abdul Raheem inaugurating the Mediation & Arbitration Cell",
   },
 ];
 
@@ -191,21 +213,53 @@ export const umrahGallery = [
   },
 ];
 
+export const azadCommemoration = {
+  title: "Commemoration programme of Maulana Abul Kalam Azad",
+  description:
+    "Maulana Abul Kalam Azad 135th Birthday Celebration and Award Presentation was inaugurated by Minister P. Rajiv.",
+  gallery: [
+    {
+      src: "/images/azad-commemoration/azad-rajiv-keynote.png",
+      alt: "Minister P. Rajiv addressing the 135th birthday celebration",
+      caption:
+        "Minister P. Rajiv inaugurating the Maulana Abul Kalam Azad 135th Birthday Celebration",
+    },
+    {
+      src: "/images/azad-commemoration/azad-rajiv-award.png",
+      alt: "Award presentation at the Azad commemoration ceremony",
+      caption:
+        "Award presentation at the 135th Birthday Celebration and Award Presentation",
+    },
+    {
+      src: "/images/azad-commemoration/azad-2021.png",
+      alt: "Justice N. Nagaresh at commemoration ceremony in 2021",
+      caption: "Justice N. Nagaresh at commemoration ceremony in 2021",
+    },
+    {
+      src: "/images/azad-commemoration/azad-2022.png",
+      alt: "Dr. Junaid Rahman, IMA President inaugurates the meeting in 2022",
+      caption: "2022 — Dr. Junaid Rahman, IMA President inaugurates the meeting",
+    },
+    {
+      src: "/images/azad-commemoration/azad-2023.png",
+      alt: "Maulana Abul Kalam Azad 135th commemorative ceremony in 2023",
+      caption: "2023 — Maulana Abul Kalam Azad 135th commemorative ceremony",
+    },
+    {
+      src: "/images/azad-commemoration/azad-shield.png",
+      alt: "Justice N. Nagaresh presenting the shield of appreciation to Dr. Junaid Rahman",
+      caption:
+        "Justice N. Nagaresh presenting the shield of appreciation to Dr. Junaid Rahman",
+    },
+    {
+      src: "/images/azad-commemoration/azad-inaugural-speech.png",
+      alt: "Inaugural speech of Hon. Justice N. Nagaresh",
+      caption: "Inaugural speech of Hon. Justice N. Nagaresh",
+    },
+  ],
+};
+
 export const events = [
-  {
-    id: "azad-commemoration",
-    title: "Commemoration of Maulana Abul Kalam Azad",
-    description:
-      "MCF paid tributes to Maulana Azad on his birth anniversary. Everyone acknowledged his contribution in the freedom movement and his passion for education.",
-    highlights: [
-      "Justice N Nagaresh at commemoration ceremony in 2021",
-      "2022 — Dr. Junaid Rahman, IMA President inaugurates the meeting",
-      "2023 — Maulana Abul Kalam Azad 135th commemorative ceremony",
-      "135th Birthday Celebration inaugurated by Minister P. Rajiv",
-      "Dr. Nazar Yousaf presented with memento by Minister P. Rajiv",
-    ],
-    image: "/images/brochure/page-06.png",
-  },
   {
     id: "basheer",
     title: "Commemoration of Vaikom Muhammad Basheer",
