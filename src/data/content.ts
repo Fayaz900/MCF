@@ -37,6 +37,62 @@ export const highlights = [
   "Empowering beneficiaries with central and state minority welfare schemes through panchayat level promoters",
 ];
 
+export type GalleryImage = {
+  src: string;
+  alt: string;
+};
+
+export type GalleryItem = {
+  id: string;
+  description: string;
+  images: GalleryImage[];
+};
+
+export const galleryItems: GalleryItem[] = [
+  {
+    id: "anti-liquor-meeting",
+    description: "Iqbal Valiya Veettil speaking at Anti-liquor committee meeting.",
+    images: [
+      {
+        src: "/images/gallery/image1.jpeg",
+        alt: "Iqbal Valiya Veettil speaking at Anti-liquor committee meeting",
+      },
+    ],
+  },
+  {
+    id: "minority-commission-sitting",
+    description: "Minority Commission sitting held at Ernakulam Collectorate.",
+    images: [
+      {
+        src: "/images/gallery/image2.jpeg",
+        alt: "Minority Commission sitting held at Ernakulam Collectorate",
+      },
+    ],
+  },
+  {
+    id: "minority-harmony-forum",
+    description:
+      "Bishop Alencheri with AICC Minority Committee All India Chairman Syed to Kurshid Ahmed, National Vice chairman Iqbal Valiyaveettil, State Chairman KK Kochu Muhammad, and State General Secretary Joseph Anthony Xavier Thayinkeri are at the Christian-Muslim Minority Harmony Forum.",
+    images: [
+      {
+        src: "/images/gallery/image3.jpeg",
+        alt: "Christian-Muslim Minority Harmony Forum gathering with Bishop Alencheri and committee members",
+      },
+    ],
+  },
+  {
+    id: "un-day-kv-thomas",
+    description:
+      "Union Minister KV Thomas draws a map of India on United Nations Day. Hibi Eden MLA, Iqbal Valiyaveettil also seen.",
+    images: [
+      {
+        src: "/images/gallery/image4.jpeg",
+        alt: "Union Minister KV Thomas drawing a map of India on United Nations Day",
+      },
+    ],
+  },
+];
+
 export const leadership = {
   chairman: {
     name: "Iqbal Valiyaveettil",
@@ -70,11 +126,13 @@ export const leadership = {
     name: "Adv. K. Siyadudeen",
     role: "Treasurer",
     bio: "LL.M (US). Advocate / Mediator / Legal Tech Innovator. ",
+    photo: "/images/team/Siyadudeen.jpeg",
   },
   chiefEditor: {
     name: "Pro. SA Shanavas",
     role: "Chief Editor",
     bio: "",
+    photo: "/images/team/shanavas.jpeg",
   },
   directorOfMedia: {
     name: "Mujeeb K. Thanoor",
@@ -350,6 +408,7 @@ export const navLinks = [
   { href: "/about", label: "About" },
   { href: "/leadership", label: "Leadership" },
   { href: "/programmes", label: "Programmes" },
+  { href: "/gallery", label: "Gallery" },
   { href: "/news", label: "In the News" },
   { href: "/contact", label: "Contact" },
 ];

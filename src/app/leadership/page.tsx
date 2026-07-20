@@ -41,7 +41,7 @@ export default function LeadershipPage() {
             eyebrow="State Committee"
             title="Office bearers"
           />
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
             {[
               ...viceChairpersons,
               treasurer,
@@ -49,8 +49,12 @@ export default function LeadershipPage() {
               directorOfMedia,
               ...secretaries,
             ].map((member, i) => (
-              <Reveal key={member.name} delay={(i % 3) * 100}>
-                <TeamCard name={member.name} role={member.role} />
+              <Reveal key={member.name} delay={(i % 2) * 100} className="h-full">
+                <TeamCard
+                  name={member.name}
+                  role={member.role}
+                  photo={"photo" in member ? member.photo : undefined}
+                />
               </Reveal>
             ))}
           </div>

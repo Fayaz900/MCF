@@ -1,10 +1,18 @@
+import Image from "next/image";
+
 interface TeamCardProps {
   name: string;
   role: string;
+  photo?: string;
   featured?: boolean;
 }
 
-export function TeamCard({ name, role, featured = false }: TeamCardProps) {
+export function TeamCard({
+  name,
+  role,
+  photo,
+  featured = false,
+}: TeamCardProps) {
   const initials = name
     .split(" ")
     .filter((w) => w.length > 1 && !w.endsWith("."))
@@ -14,18 +22,26 @@ export function TeamCard({ name, role, featured = false }: TeamCardProps) {
 
   return (
     <article
-      className={`group rounded-2xl border border-mcf-navy/8 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-mcf-green/30 hover:shadow-lg hover:shadow-mcf-navy/5 ${
-        featured ? "lg:col-span-2 lg:flex lg:gap-8" : ""
+      className={`group flex h-full items-center gap-5 rounded-2xl border border-mcf-navy/8 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-mcf-green/30 hover:shadow-lg hover:shadow-mcf-navy/5 ${
+        featured ? "lg:col-span-2" : ""
       }`}
     >
-      <div
-        className={`flex shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-mcf-navy to-mcf-green font-display text-2xl font-bold text-white transition-transform duration-300 group-hover:scale-105 ${
-          featured ? "h-28 w-28" : "mb-4 h-16 w-16 text-lg"
-        }`}
-      >
-        {initials}
-      </div>
-      <div className={featured ? "mt-0" : ""}>
+      {photo ? (
+        <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-mcf-navy/5 transition-transform duration-300 group-hover:scale-105">
+          <Image
+            src={photo}
+            alt={name}
+            fill
+            className="object-cover object-top"
+            sizes="80px"
+          />
+        </div>
+      ) : (
+        <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-linear-to-br from-mcf-navy to-mcf-green font-display text-xl font-bold text-white transition-transform duration-300 group-hover:scale-105">
+          {initials}
+        </div>
+      )}
+      <div className="min-w-0">
         <h3 className="font-display text-lg font-semibold text-mcf-navy">
           {name}
         </h3>

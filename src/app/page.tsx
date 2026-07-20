@@ -10,12 +10,14 @@ import {
 import { DecorativeCircles } from "@/components/DecorativeCircles";
 import { EventCard } from "@/components/EventCard";
 import { NewsCard } from "@/components/NewsCard";
+import { GalleryGrid } from "@/components/GalleryGrid";
 import { ProgrammeCard } from "@/components/ProgrammeCard";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import {
   about,
   events,
+  galleryItems,
   hero,
   highlights,
   leadership,
@@ -306,6 +308,27 @@ export default function HomePage() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <div className="mb-12 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <SectionHeading
+              eyebrow="Gallery"
+              title="Moments from our activities"
+              description="A visual record of key meetings, public initiatives, and community engagement."
+            />
+            {galleryItems.length > 4 && (
+              <Link
+                href="/gallery"
+                className="shrink-0 text-sm font-semibold text-mcf-green"
+              >
+                View full gallery →
+              </Link>
+            )}
+          </div>
+          <GalleryGrid items={galleryItems.slice(0, 4)} />
         </div>
       </section>
 
