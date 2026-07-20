@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.shortName}`,
   },
   description:
-    "Muslim Cultural Foundation — a registered charitable NGO in Kerala empowering communities through education, welfare, cultural programmes, and social harmony since 2011.",
+    "Muslim Cultural Foundation — a registered charitable NGO in Kerala empowering communities through education, welfare, cultural programmes, and social harmony for the future and development of nation since 2011.",
   keywords: [
     "Muslim Cultural Foundation",
     "MCF",

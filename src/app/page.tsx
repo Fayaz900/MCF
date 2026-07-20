@@ -191,7 +191,6 @@ export default function HomePage() {
                 name: leadership.generalSecretary.name,
                 role: leadership.generalSecretary.role,
                 photo: leadership.generalSecretary.photo,
-                detail: leadership.generalSecretary.bio,
               },
             ].map((member, i) => (
               <Reveal
@@ -215,9 +214,11 @@ export default function HomePage() {
                   <h3 className="mt-1 font-display text-xl font-semibold text-mcf-navy">
                     {member.name}
                   </h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-foreground/65">
-                    {member.detail}
-                  </p>
+                  {"detail" in member && member.detail && (
+                    <p className="mt-1.5 text-sm leading-relaxed text-foreground/65">
+                      {member.detail}
+                    </p>
+                  )}
                 </div>
               </Reveal>
             ))}

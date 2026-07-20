@@ -12,8 +12,15 @@ export const metadata: Metadata = {
 };
 
 export default function LeadershipPage() {
-  const { chairman, generalSecretary, viceChairpersons, treasurer, secretaries } =
-    leadership;
+  const {
+    chairman,
+    generalSecretary,
+    viceChairpersons,
+    treasurer,
+    chiefEditor,
+    directorOfMedia,
+    secretaries,
+  } = leadership;
 
   return (
     <div className="py-16">
@@ -37,15 +44,13 @@ export default function LeadershipPage() {
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
               ...viceChairpersons,
-              {
-                name: treasurer.name,
-                role: treasurer.role,
-                bio: treasurer.bio,
-              },
+              treasurer,
+              chiefEditor,
+              directorOfMedia,
               ...secretaries,
             ].map((member, i) => (
               <Reveal key={member.name} delay={(i % 3) * 100}>
-                <TeamCard {...member} />
+                <TeamCard name={member.name} role={member.role} />
               </Reveal>
             ))}
           </div>
@@ -69,9 +74,6 @@ export default function LeadershipPage() {
                 </h3>
                 <p className="mt-1 text-sm font-medium text-mcf-green">
                   {member.title}
-                </p>
-                <p className="mt-3 text-sm leading-relaxed text-foreground/70">
-                  {member.bio}
                 </p>
               </Reveal>
             ))}

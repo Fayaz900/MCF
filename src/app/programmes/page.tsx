@@ -58,7 +58,12 @@ export default function ProgrammesPage() {
                 <p className="mt-4 text-sm leading-relaxed text-foreground/75">
                   {programme.description}
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-foreground/65">
+                {"detailsHeading" in programme && programme.detailsHeading && (
+                  <h3 className="mt-5 font-display text-2xl font-semibold text-mcf-navy">
+                    {programme.detailsHeading}
+                  </h3>
+                )}
+                <p className="mt-3 text-base leading-relaxed text-foreground/65">
                   {programme.details}
                 </p>
                 {programme.cta && (

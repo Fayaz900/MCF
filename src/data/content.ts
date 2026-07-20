@@ -27,14 +27,14 @@ export const about = {
 };
 
 export const highlights = [
-  "Promoting information and knowledge in education, health, entrepreneurship, arts, sports, and law",
+  "Promoting information and knowledge in education, health, entrepreneurship, arts and law",
   "Motivating self-reliant and sustainable achievement of the community",
   "Eliminating poverty through financial and social interventions",
-  "Promoting entrepreneurship through micro-financing and new livelihood opportunities",
+  "Promoting entrepreneurship through micro-level education and new livelihood opportunities",
   "Strengthening the community from grass root level with confidence and employment proficiency",
   "Promoting natural resources management and conservation practices",
   "Organizing Self-Help Groups (SHG) among women on the Kudumbasree model",
-  "Empowering beneficiaries with central and state minority welfare schemes through panchayath level promoters",
+  "Empowering beneficiaries with central and state minority welfare schemes through panchayat level promoters",
 ];
 
 export const leadership = {
@@ -61,24 +61,29 @@ export const leadership = {
   },
   viceChairpersons: [
     {
-      name: "Adv. Muhammed Thoyyib Hudawi",
-      role: "Vice Chairperson",
-      bio: "Practicing lawyer in many courts. PRO Honorary of Samastha.",
-    },
-    {
       name: "Adv. Nazeeba Shukoor",
       role: "Vice Chairperson",
       bio: "B.Com, LLM. Practicing as advocate in High Court for the past 21 years.",
     },
   ],
   treasurer: {
-    name: "Sri. P. E Meerza Zaheer",
+    name: "Adv. K. Siyadudeen",
     role: "Treasurer",
     bio: "LL.M (US). Advocate / Mediator / Legal Tech Innovator. ",
   },
+  chiefEditor: {
+    name: "Pro. SA Shanavas",
+    role: "Chief Editor",
+    bio: "",
+  },
+  directorOfMedia: {
+    name: "Mujeeb K. Thanoor",
+    role: "Director of Media",
+    bio: "",
+  },
   secretaries: [
     {
-      name: "Adv. A. Aseem Hussain",
+      name: "Adv. A. Naseem Hussain",
       role: "Secretary",
       bio: "Practicing as a Lawyer, running an institution, and a social worker from Trivandrum.",
     },
@@ -135,10 +140,11 @@ export const programmes = [
     subtitle: "Maulana Azad Academy for Training and Empowerment",
     description:
       "A dream project for education and uplifting of the community. To be the number one service provider in Education Services — the name that pops up every time a student thinks of studying abroad anywhere in the world.",
+    detailsHeading: "Moulana Abul Kalam Azad",
     details:
-      "MATE provides counselling for career choice and takes care of the admission and travel process.",
+      "Maulana Abul Kalam Azad (1888–1958) was one of India's foremost freedom fighters, an eminent scholar, journalist, and visionary educationist. Born in Makkah and raised in Calcutta (now Kolkata), he displayed exceptional intellectual brilliance from an early age. Through his influential Urdu journal Al-Hilal, he inspired patriotic consciousness and opposed British colonial rule. A close associate of Mahatma Gandhi, Azad played a pivotal role in the Indian freedom movement and became the youngest President of the Indian National Congress in 1923. After Independence, he served as India's first Minister of Education, laying the foundation for modern education and promoting scientific research, cultural institutions, and higher learning. He championed national unity, secularism, and communal harmony, believing that India's strength lay in its diversity. Revered as a symbol of wisdom, integrity, and patriotism, Maulana Azad's enduring legacy continues to inspire generations in the pursuit of knowledge, unity, and nation-building.",
     cta: "Discover your study abroad dream!",
-    image: "/images/brochure/page-04.png",
+    image: "/images/maulana.jpg",
     accent: "navy" as const,
   },
   {
@@ -320,7 +326,7 @@ export const newsItems = [
     source: "Madhyamam",
     headline: "Talibanism is a danger — Muslim Cultural Foundation",
     summary:
-      "MCF takes a firm stand against extremism, promoting moderate Islamic values and social harmony.",
+      "MCF takes a firm stand against extremism, promoting moderate Islamic values and social harmony for the future and development of nation.",
     category: "Advocacy",
   },
   {

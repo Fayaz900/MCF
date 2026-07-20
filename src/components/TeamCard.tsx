@@ -1,11 +1,10 @@
 interface TeamCardProps {
   name: string;
   role: string;
-  bio: string;
   featured?: boolean;
 }
 
-export function TeamCard({ name, role, bio, featured = false }: TeamCardProps) {
+export function TeamCard({ name, role, featured = false }: TeamCardProps) {
   const initials = name
     .split(" ")
     .filter((w) => w.length > 1 && !w.endsWith("."))
@@ -31,9 +30,6 @@ export function TeamCard({ name, role, bio, featured = false }: TeamCardProps) {
           {name}
         </h3>
         <p className="mt-1 text-sm font-medium text-mcf-green">{role}</p>
-        <p className="mt-3 text-sm leading-relaxed text-foreground/70">
-          {bio}
-        </p>
       </div>
     </article>
   );

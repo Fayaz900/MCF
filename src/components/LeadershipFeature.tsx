@@ -88,9 +88,6 @@ export function LeadershipFeature({
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-sm leading-relaxed text-foreground/70">
-                {chairman.bio}
-              </p>
               <p className="mt-4 rounded-xl bg-mcf-cream px-4 py-3 text-xs text-foreground/60">
                 {chairman.contact}
               </p>
@@ -131,9 +128,6 @@ export function LeadershipFeature({
               <h2 className="mt-3 font-display text-2xl font-semibold text-mcf-navy">
                 {generalSecretary.name}
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-foreground/70">
-                {generalSecretary.bio}
-              </p>
             </div>
           </div>
 
