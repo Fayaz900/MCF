@@ -53,7 +53,11 @@ export default function LeadershipPage() {
                 <TeamCard
                   name={member.name}
                   role={member.role}
-                  photo={"photo" in member ? member.photo : undefined}
+                  photo={
+                    "photo" in member && typeof member.photo === "string"
+                      ? member.photo
+                      : undefined
+                  }
                 />
               </Reveal>
             ))}
