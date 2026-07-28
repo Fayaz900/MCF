@@ -50,22 +50,13 @@ export type GalleryItem = {
 
 export const galleryItems: GalleryItem[] = [
   {
-    id: "anti-liquor-meeting",
-    description: "Iqbal Valiya Veettil speaking at Anti-liquor committee meeting.",
+    id: "un-day-kv-thomas",
+    description:
+      "Union Minister KV Thomas draws a map of India on United Nations Day. Hibi Eden MLA, Iqbal Valiyaveettil also seen.",
     images: [
       {
-        src: "/images/gallery/image1.jpeg",
-        alt: "Iqbal Valiya Veettil speaking at Anti-liquor committee meeting",
-      },
-    ],
-  },
-  {
-    id: "minority-commission-sitting",
-    description: "Minority Commission sitting held at Ernakulam Collectorate.",
-    images: [
-      {
-        src: "/images/gallery/image2.jpeg",
-        alt: "Minority Commission sitting held at Ernakulam Collectorate",
+        src: "/images/gallery/image4.jpeg",
+        alt: "Union Minister KV Thomas drawing a map of India on United Nations Day",
       },
     ],
   },
@@ -81,13 +72,22 @@ export const galleryItems: GalleryItem[] = [
     ],
   },
   {
-    id: "un-day-kv-thomas",
-    description:
-      "Union Minister KV Thomas draws a map of India on United Nations Day. Hibi Eden MLA, Iqbal Valiyaveettil also seen.",
+    id: "minority-commission-sitting",
+    description: "Minority Commission sitting held at Ernakulam Collectorate.",
     images: [
       {
-        src: "/images/gallery/image4.jpeg",
-        alt: "Union Minister KV Thomas drawing a map of India on United Nations Day",
+        src: "/images/gallery/image2.jpeg",
+        alt: "Minority Commission sitting held at Ernakulam Collectorate",
+      },
+    ],
+  },
+  {
+    id: "anti-liquor-meeting",
+    description: "Iqbal Valiya Veettil speaking at Anti-liquor committee meeting.",
+    images: [
+      {
+        src: "/images/gallery/image1.jpeg",
+        alt: "Iqbal Valiya Veettil speaking at Anti-liquor committee meeting",
       },
     ],
   },
@@ -137,7 +137,8 @@ export const leadership = {
   directorOfMedia: {
     name: "Mujeeb K. Thanoor",
     role: "Director of Media",
-    bio: "",
+    bio: "A distinguished media personality, writer, and socio-cultural organizer. Holding a postgraduate degree in English Language and Literature with a specialization in Writing for the Media, he has contributed to renowned publications, including The Times of India and Esquire. Over the years, he has interviewed nationally acclaimed leaders, earning recognition for insightful journalism. Beyond the newsroom, he is celebrated as an influential national political debater, committed cultural advocate and perspective music critic. His work reflects intellectual depth, literary elegance, and a lasting dedication to public discourse, culture, and meaningful communication. He is from Tanur in Malappuram, Kerala.",
+    photo: "/images/team/mujeeb.png",
   },
   secretaries: [
     {

@@ -107,6 +107,9 @@ body {
 .intro-4 {
   animation-delay: 0.44s;
 }
+.intro-5 {
+  animation-delay: 0.57s;
+}
 .intro-img {
   opacity: 0;
   animation: zoom-in 1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;

@@ -63,17 +63,27 @@ export default function HomePage() {
         <DecorativeCircles />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 lg:grid-cols-2 lg:px-8 lg:py-24">
           <div>
-            <p className="intro intro-1 font-script text-3xl text-mcf-green sm:text-4xl">
+            <div className="intro intro-1">
+              <Image
+                src="/images/mcf-logo.png"
+                alt={`${site.name} logo`}
+                width={320}
+                height={120}
+                priority
+                className="h-16 w-auto sm:h-20 lg:h-24"
+              />
+            </div>
+            <p className="intro intro-2 mt-5 font-script text-3xl text-mcf-green sm:text-4xl">
               {site.tagline}
             </p>
-            <h1 className="intro intro-2 mt-4 font-display text-4xl font-semibold leading-[1.1] text-mcf-navy sm:text-5xl lg:text-6xl">
+            <h1 className="intro intro-3 mt-4 font-display text-4xl font-semibold leading-[1.1] text-mcf-navy sm:text-5xl lg:text-6xl">
               {hero.headline}
               <span className="block text-mcf-green">{hero.subheadline}</span>
             </h1>
-            <p className="intro intro-3 mt-6 max-w-lg text-base leading-relaxed text-foreground/70">
+            <p className="intro intro-4 mt-6 max-w-lg text-base leading-relaxed text-foreground/70">
               {hero.description}
             </p>
-            <div className="intro intro-4 mt-8 flex flex-wrap gap-4">
+            <div className="intro intro-5 mt-8 flex flex-wrap gap-4">
               <Link
                 href="/about"
                 className="group inline-flex items-center gap-2 rounded-full bg-mcf-navy px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-mcf-navy/90 hover:shadow-lg hover:shadow-mcf-navy/25"

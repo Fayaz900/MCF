@@ -53,6 +53,7 @@ export default function LeadershipPage() {
                 <TeamCard
                   name={member.name}
                   role={member.role}
+                  bio={member.bio}
                   photo={
                     "photo" in member && typeof member.photo === "string"
                       ? member.photo
@@ -82,6 +83,9 @@ export default function LeadershipPage() {
                 </h3>
                 <p className="mt-1 text-sm font-medium text-mcf-green">
                   {member.title}
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-foreground/70">
+                  {member.bio}
                 </p>
               </Reveal>
             ))}
