@@ -349,14 +349,6 @@ export const events = [
     ],
     image: "/images/brochure/page-03.png",
   },
-  {
-    id: "head-office",
-    title: "Head Office Inauguration",
-    description:
-      "Inauguration of head office at Mather Square by global veteran of business Sri. Nella Shamzudeen, Nella Group in 2021.",
-    highlights: ["MCF Core Team gathering at the new headquarters"],
-    image: "/images/brochure/page-04.png",
-  },
 ];
 
 export const newsItems = [
