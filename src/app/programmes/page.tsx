@@ -49,6 +49,15 @@ export default function ProgrammesPage() {
                 />
               </Reveal>
               <Reveal delay={120}>
+                {"logo" in programme && programme.logo ? (
+                  <Image
+                    src={programme.logo}
+                    alt={`${programme.title} logo`}
+                    width={280}
+                    height={100}
+                    className="mb-4 h-14 w-auto object-contain object-left sm:h-16"
+                  />
+                ) : null}
                 <p className="text-xs font-semibold uppercase tracking-wider text-mcf-green">
                   {programme.subtitle}
                 </p>

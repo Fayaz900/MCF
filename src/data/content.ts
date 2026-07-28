@@ -120,6 +120,7 @@ export const leadership = {
       name: "Adv. Nazeeba Shukoor",
       role: "Vice Chairperson",
       bio: "B.Com, LLM. Practicing as advocate in High Court for the past 21 years.",
+      photo: "/images/team/nazeeba.png",
     },
   ],
   treasurer: {
@@ -145,21 +146,25 @@ export const leadership = {
       name: "Adv. A. Naseem Hussain",
       role: "Secretary",
       bio: "Practicing as a Lawyer, running an institution, and a social worker from Trivandrum.",
+      photo: "/images/team/naseem.png",
     },
     {
       name: "Adv. C.A. Majeed",
       role: "Secretary",
       bio: "Practicing Advocate in the Kerala High Court. Presently officiating as Executive Director of RAMS by CRAFT, a stand-alone MBA College",
+      photo: "/images/team/majeed.png",
     },
     {
       name: "Dr. P.M Naushad Ali",
       role: "Secretary",
       bio: "Professor in the Department of Library and Information Science, Aligarh Muslim University, Aligarh, U.P India. Presently, he is provost at AMU.",
+      photo: "/images/team/naushad.png",
     },
     {
       name: "Adv. Manzoor Ali",
       role: "Secretary",
       bio: "Practicing for the last 27 years in High Court and other various courts.",
+      photo: "/images/team/manzoor.png",
     },
   ],
 };
@@ -204,6 +209,7 @@ export const programmes = [
       "Maulana Abul Kalam Azad (1888–1958) was one of India's foremost freedom fighters, an eminent scholar, journalist, and visionary educationist. Born in Makkah and raised in Calcutta (now Kolkata), he displayed exceptional intellectual brilliance from an early age. Through his influential Urdu journal Al-Hilal, he inspired patriotic consciousness and opposed British colonial rule. A close associate of Mahatma Gandhi, Azad played a pivotal role in the Indian freedom movement and became the youngest President of the Indian National Congress in 1923. After Independence, he served as India's first Minister of Education, laying the foundation for modern education and promoting scientific research, cultural institutions, and higher learning. He championed national unity, secularism, and communal harmony, believing that India's strength lay in its diversity. Revered as a symbol of wisdom, integrity, and patriotism, Maulana Azad's enduring legacy continues to inspire generations in the pursuit of knowledge, unity, and nation-building.",
     cta: "Discover your study abroad dream!",
     image: "/images/maulana.jpg",
+    logo: "/images/mate-logo.png",
     accent: "navy" as const,
   },
   {
