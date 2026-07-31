@@ -50,6 +50,17 @@ export type GalleryItem = {
 
 export const galleryItems: GalleryItem[] = [
   {
+    id: "shanimol-usman-bouquet",
+    description:
+      "A.I.C.C. Minority Cell All India Vice Chairman Iqbal Valiyaveetil presents a bouquet to Kerala Assembly Deputy Speaker Advocate Shanimol Usman at her official residence. Kerala University Arabic Department Former Head Dr. A.Ubaid and Journalist Mujeeb. K. Tanur are nearby.",
+    images: [
+      {
+        src: "/images/gallery/image5.jpeg",
+        alt: "Iqbal Valiyaveetil presenting a bouquet to Advocate Shanimol Usman",
+      },
+    ],
+  },
+  {
     id: "un-day-kv-thomas",
     description:
       "Union Minister KV Thomas draws a map of India on United Nations Day. Hibi Eden MLA, Iqbal Valiyaveettil also seen.",
