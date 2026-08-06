@@ -15,13 +15,6 @@ type Chairman = {
   contact: string;
 };
 
-type GeneralSecretary = {
-  name: string;
-  role: string;
-  photo: string;
-  bio: string;
-};
-
 const cardClass =
   "group flex h-full w-full flex-col overflow-hidden rounded-3xl border border-mcf-navy/8 bg-white p-6 shadow-sm transition-shadow duration-300 hover:shadow-lg hover:shadow-mcf-navy/5 sm:p-8";
 
@@ -34,17 +27,11 @@ const photoWrap =
 const photoImg =
   "object-cover object-top transition-transform duration-500 group-hover:scale-105";
 
-export function LeadershipFeature({
-  chairman,
-  generalSecretary,
-}: {
-  chairman: Chairman;
-  generalSecretary: GeneralSecretary;
-}) {
+export function LeadershipFeature({ chairman }: { chairman: Chairman }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="mt-12 grid items-stretch gap-8 lg:grid-cols-2">
+    <div className="mt-12 max-w-2xl">
       <Reveal variant="left" className="flex">
         <article className={cardClass}>
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
@@ -111,48 +98,6 @@ export function LeadershipFeature({
               }`}
             />
           </button>
-        </article>
-      </Reveal>
-
-      <Reveal delay={140} className="flex">
-        <article className={cardClass}>
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
-            <div className={photoWrap}>
-              <Image
-                src={generalSecretary.photo}
-                alt={generalSecretary.name}
-                fill
-                className={photoImg}
-                sizes="128px"
-              />
-            </div>
-            <div>
-              <span className={badgeClass}>{generalSecretary.role}</span>
-              <h2 className="mt-3 font-display text-2xl font-semibold text-mcf-navy">
-                {generalSecretary.name}
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-foreground/70">
-                {generalSecretary.bio}
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-auto grid grid-cols-3 gap-3 border-t border-mcf-navy/8 pt-6 text-center">
-            {[
-              { value: "State", label: "Co-ordinator" },
-              { value: "Kannur", label: "Based in" },
-              { value: "Social", label: "Worker" },
-            ].map((stat) => (
-              <div key={stat.label} className="rounded-xl bg-mcf-cream px-2 py-3">
-                <p className="font-display text-lg font-bold text-mcf-navy">
-                  {stat.value}
-                </p>
-                <p className="mt-0.5 text-[11px] text-foreground/55">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
-          </div>
         </article>
       </Reveal>
     </div>

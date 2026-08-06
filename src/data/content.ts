@@ -37,6 +37,21 @@ export const highlights = [
   "Empowering beneficiaries with central and state minority welfare schemes through panchayat level promoters",
 ];
 
+export const featuredEvent = {
+  id: "women-entrepreneurs-meet-2026",
+  badge: "Upcoming Event",
+  title: "Muslim Women Entrepreneurs' Meet 2026",
+  date: "Saturday, 8 August 2026",
+  time: "10:00 AM – 4:00 PM",
+  venue: "Renewal Centre, Kaloor, Ernakulam (Kochi)",
+  contact: "9947009414",
+  description:
+    "Bringing together aspiring and established Muslim women entrepreneurs for learning, networking, and growth. Empowering women through entrepreneurship, leadership, innovation, and business opportunities — with distinguished guests including senior IAS officers, the Deputy Speaker of Kerala, and other eminent personalities.",
+  inauguration: "Advt. Shanimol Usman — Deputy Speaker, Kerala Assembly",
+  presidential: "Iqbal Valiyaveettil — Presidential Address",
+  image: "/images/events/women-entrepreneurs-meet-2026.png",
+};
+
 export type GalleryImage = {
   src: string;
   alt: string;
@@ -122,7 +137,7 @@ export const leadership = {
   },
   generalSecretary: {
     name: "Sri. B. Ismayil",
-    role: "General Secretary & State Co-ordinator",
+    role: "General Secretary",
     bio: "Businessman and social worker from Kannur.",
     photo: "/images/team/general-secretary.png",
   },
@@ -155,7 +170,7 @@ export const leadership = {
   secretaries: [
     {
       name: "Adv. A. Naseem Hussain",
-      role: "Secretary",
+      role: "Vice Chairperson",
       bio: "Practicing as a Lawyer, running an institution, and a social worker from Trivandrum.",
       photo: "/images/team/naseem.png",
     },
@@ -177,6 +192,12 @@ export const leadership = {
       bio: "Practicing for the last 27 years in High Court and other various courts.",
       photo: "/images/team/manzoor.png",
     },
+    {
+      name: "SM Haja",
+      role: "Secretary",
+      bio: "Leading businessman in Alappuzha.",
+      photo: "/images/team/haja.png",
+    },
   ],
 };
 
@@ -185,26 +206,31 @@ export const advisoryBoard = [
     name: "Adv. S.M. Ameerul Millath",
     title: "ICLS Retd.",
     bio: "Former Regional Director, Ministry of Corporate Affairs, Govt. of India (Western Region-Mumbai). Former Registrar of Companies, Kerala. Served as Officer on Special Duty to the Union Minister for State Home and Information & Broadcasting, New Delhi. Currently practicing advocate specializing in corporate law.",
+    photo: "/images/team/ameerul.png",
   },
   {
     name: "Dr. M. I. Junaid Rahman",
     title: "Paediatrician",
     bio: "Former Superintendent General of Ernakulam General Hospital and former DMO of Ernakulam. Currently Medical Director at Sudheendra Hospital, Ernakulam.",
+    photo: "/images/team/junaid.png",
   },
   {
     name: "Dr. V.A. Afzal",
     title: "Managing Director, Bismi Group",
     bio: "Consultant Orthodontist and former Principal and Head of Orthodontics at Al-Azhar Dental College. Managing Director of Bismi Group of Concerns.",
+    photo: "/images/team/afzal.png",
   },
   {
     name: "Dr. A.A. Mohamed Hatha",
     title: "Academic & Researcher",
     bio: "Former Director of School of Marine Sciences, CUSAT. Fulbright Scholar and Country Ambassador of the American Society for Microbiology. Led the 2nd Indian Arctic Expedition. Authored 14 books and 250+ research articles.",
+    photo: "/images/team/hatha.png",
   },
   {
     name: "Sri. Sayed Mohamad IRS",
     title: "Former IRS Officer",
     bio: "Retired Deputy Director of the Enforcement Directorate, Kochi. Recipient of the President's Award. Currently consultant and advocate in FEMA and PMLA laws.",
+    photo: "/images/team/sayed-mohamad.png",
   },
 ];
 

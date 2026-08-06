@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { DecorativeCircles } from "@/components/DecorativeCircles";
 import { EventCard } from "@/components/EventCard";
+import { FeaturedEventBanner } from "@/components/FeaturedEventBanner";
 import { NewsCard } from "@/components/NewsCard";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { ProgrammeCard } from "@/components/ProgrammeCard";
@@ -136,6 +137,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <FeaturedEventBanner />
 
       <section className="py-20">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
