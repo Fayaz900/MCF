@@ -169,7 +169,7 @@ export const leadership = {
   },
   secretaries: [
     {
-      name: "Adv. A. Naseem Hussain",
+      name: "Adv. A. Aseem Hussain",
       role: "Vice Chairperson",
       bio: "Practicing as a Lawyer, running an institution, and a social worker from Trivandrum.",
       photo: "/images/team/naseem.png",
