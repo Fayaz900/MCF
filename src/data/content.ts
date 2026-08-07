@@ -148,6 +148,12 @@ export const leadership = {
       bio: "B.Com, LLM. Practicing as advocate in High Court for the past 21 years.",
       photo: "/images/team/nazeeba.png",
     },
+    {
+      name: "Adv. A. Aseem Hussain",
+      role: "Vice Chairperson",
+      bio: "Practicing as a Lawyer, running an institution, and a social worker from Trivandrum.",
+      photo: "/images/team/naseem.png",
+    },
   ],
   treasurer: {
     name: "Adv. K. Siyadudeen",
@@ -168,12 +174,6 @@ export const leadership = {
     photo: "/images/team/mujeeb.png",
   },
   secretaries: [
-    {
-      name: "Adv. A. Aseem Hussain",
-      role: "Vice Chairperson",
-      bio: "Practicing as a Lawyer, running an institution, and a social worker from Trivandrum.",
-      photo: "/images/team/naseem.png",
-    },
     {
       name: "Adv. C.A. Majeed",
       role: "Secretary",
