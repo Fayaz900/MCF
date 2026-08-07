@@ -1,13 +1,13 @@
 export const site = {
   name: "Muslim Cultural Foundation",
   shortName: "MCF",
-  tagline: "In harmony we grow",
+  tagline: "In harmony we grow with the nation",
   motto: "Driven by charity, guided by compassion.",
   registration: "ER/1099-11",
   registeredYear: 2011,
   address:
     "67/432, A Block, First Floor, Mather Square, Opp. North Railway Station, Kochi-682018",
-  phone: "7025056422",
+  phone: "9947009414",
   email: "info@muslimculturalfoundation.org",
   website: "www.muslimculturalfoundation.org",
 };
@@ -33,7 +33,7 @@ export const highlights = [
   "Promoting entrepreneurship through micro-level education and new livelihood opportunities",
   "Strengthening the community from grass root level with confidence and employment proficiency",
   "Promoting natural resources management and conservation practices",
-  "Organizing Self-Help Groups (SHG) among women on the Kudumbasree model",
+  "Organizing Self-Help Groups (SHG) among women like kerala Kudumbasree model",
   "Empowering beneficiaries with central and state minority welfare schemes through panchayat level promoters",
 ];
 
@@ -41,7 +41,7 @@ export const featuredEvent = {
   id: "women-entrepreneurs-meet-2026",
   badge: "Upcoming Event",
   title: "Muslim Women Entrepreneurs' Meet 2026",
-  date: "Saturday, 8 August 2026",
+  date: "Saturday, 29 August 2026",
   time: "10:00 AM – 4:00 PM",
   venue: "Renewal Centre, Kaloor, Ernakulam (Kochi)",
   contact: "9947009414",
