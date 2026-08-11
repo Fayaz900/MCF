@@ -38,15 +38,22 @@ export default function ProgrammesPage() {
             >
               <Reveal
                 variant={index % 2 === 1 ? "up" : "left"}
-                className="group relative aspect-[4/3] overflow-hidden rounded-3xl shadow-lg"
+                className="space-y-4"
               >
-                <Image
-                  src={programme.image}
-                  alt={programme.title}
-                  fill
-                  className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                />
+                <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl shadow-lg">
+                  <Image
+                    src={programme.image}
+                    alt={programme.title}
+                    fill
+                    className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                  />
+                </div>
+                {"detailsHeading" in programme && programme.detailsHeading && (
+                  <h3 className="text-center font-display text-2xl font-semibold text-mcf-navy">
+                    {programme.detailsHeading}
+                  </h3>
+                )}
               </Reveal>
               <Reveal delay={120}>
                 {"logo" in programme && programme.logo ? (
@@ -67,11 +74,6 @@ export default function ProgrammesPage() {
                 <p className="mt-4 text-sm leading-relaxed text-foreground/75">
                   {programme.description}
                 </p>
-                {"detailsHeading" in programme && programme.detailsHeading && (
-                  <h3 className="mt-5 font-display text-2xl font-semibold text-mcf-navy">
-                    {programme.detailsHeading}
-                  </h3>
-                )}
                 <p className="mt-3 text-base leading-relaxed text-foreground/65">
                   {programme.details}
                 </p>
