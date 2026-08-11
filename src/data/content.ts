@@ -49,7 +49,7 @@ export const featuredEvent = {
     "Bringing together aspiring and established Muslim women entrepreneurs for learning, networking, and growth. Empowering women through entrepreneurship, leadership, innovation, and business opportunities — with distinguished guests including senior IAS officers, the Deputy Speaker of Kerala, and other eminent personalities.",
   inauguration: "Advt. Shanimol Usman — Deputy Speaker, Kerala Assembly",
   presidential: "Iqbal Valiyaveettil — Presidential Address",
-  image: "/images/events/women-entrepreneurs-meet-2026.png",
+  image: "/images/events/women-entrepreneurs-meet-2026.jpg",
 };
 
 export type GalleryImage = {
